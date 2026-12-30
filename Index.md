@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Reverse Vowels of a String](./LeetCode/Easy/Reverse%20Vowels%20of%20a%20String) - *Easy*
 - [Concatenation of Array](./LeetCode/Easy/Concatenation%20of%20Array) - *Easy*
 - [Two Sum](./LeetCode/Easy/Two%20Sum) - *Easy*
 - [Is Subsequence](./LeetCode/Easy/Is%20Subsequence) - *Easy*
