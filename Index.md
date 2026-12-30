@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Reverse String](./LeetCode/Easy/Reverse%20String) - *Easy*
 - [Can Place Flowers](./LeetCode/Easy/Can%20Place%20Flowers) - *Easy*
 - [Reverse Vowels of a String](./LeetCode/Easy/Reverse%20Vowels%20of%20a%20String) - *Easy*
 - [Concatenation of Array](./LeetCode/Easy/Concatenation%20of%20Array) - *Easy*
