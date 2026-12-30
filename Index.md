@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Concatenation of Array](./LeetCode/Easy/Concatenation%20of%20Array) - *Easy*
 - [Two Sum](./LeetCode/Easy/Two%20Sum) - *Easy*
 - [Is Subsequence](./LeetCode/Easy/Is%20Subsequence) - *Easy*
 - [Move Zeroes](./LeetCode/Easy/Move%20Zeroes) - *Easy*
