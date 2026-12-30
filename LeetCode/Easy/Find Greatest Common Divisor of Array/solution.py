@@ -1,0 +1,13 @@
+class Solution(object):
+    def findGCD(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: int
+        """
+        a=max(nums)
+        b=min(nums)  
+        while b!=0:
+            res=a%b
+            a=b
+            b=res
+        return a     
