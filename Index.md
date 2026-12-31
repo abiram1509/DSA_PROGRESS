@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Remove Duplicates from Sorted Array](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20Array) - *Easy*
 - [Remove Element](./LeetCode/Easy/Remove%20Element) - *Easy*
 - [Find Greatest Common Divisor of Array](./LeetCode/Easy/Find%20Greatest%20Common%20Divisor%20of%20Array) - *Easy*
 - [Reverse String](./LeetCode/Easy/Reverse%20String) - *Easy*
